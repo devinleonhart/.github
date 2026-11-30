@@ -4,7 +4,7 @@ How my repositories are laid out and changed. A repository may differ where it h
 
 ## README
 
-Sections in this order. Leave out one that does not apply; add none.
+`README_TEMPLATE.md` here is the starting point for every README. Sections in this order. Leave out one that does not apply; add none.
 
 1. **Title** and one sentence saying what the project is.
 2. **Features**: what it does. Commands for a bot, pages and addresses for an application.
