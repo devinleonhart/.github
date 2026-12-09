@@ -28,6 +28,7 @@ Write plain statements of fact. No badges, no paths of one machine, no secrets, 
 
 ## Branches and commits
 
+- Clone and push over SSH: a remote is `git@github.com:devinleonhart/<repo>.git`, never `https://`.
 - Work on a branch and merge it to `master`. Delete the branch when it is merged; only `master` stays.
 - A commit's subject is one imperative sentence without a full stop: `Serve MCP at /mcp`.
 - The body, if any, says why.
